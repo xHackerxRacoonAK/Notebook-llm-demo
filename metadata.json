@@ -1,0 +1,5 @@
+{
+  "name": "NoteLLM - AI Notebook Assistant",
+  "description": "A powerful AI-driven notebook application that allows you to organize notes, upload PDFs, and chat with your content using Gemini Pro.",
+  "requestFramePermissions": []
+}
